@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>temeperature converter</title>
+    <link rel="stylesheet" href="homepage.css" >
+</head>
+<body>  
+    <form>
+        <h1>Temparature converter</h1>
+        <input type="number" id="textBox" value="0"> <br>
+        <input type="radio" id="toFareinheit" name="unit">
+        <label for="toFareinheit">celsius➡Fareinheit</label> <br>
+        <input type="radio" id="toCelsius" name="unit">
+        <label for="toCelsius">Fareinheit➡ Celsius</label> <br>
+        <button id="buttn"   onclick= "convert()">calculate</button> <br>
+        
+    </form>
+    <h4 id="results"> </h4>
+<script src="homepage.js"></script>
+</body>
+</html>
